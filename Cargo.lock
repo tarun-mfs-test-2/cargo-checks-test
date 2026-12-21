@@ -38,3 +38,22 @@ dependencies = [
  "ryu",
  "serde",
 ]
+
+[[package]]
+name = "env-test-guard"
+version = "0.2.0"
+source = "git+https://github.com/example/env-test-guard?branch=main#0123456789abcdef0123456789abcdef01234567"
+
+[[package]]
+name = "serde_core"
+version = "1.0.230"
+source = "registry+https://my-company-registry.example.com/index"
+
+[[package]]
+name = "tokio"
+version = "1.54.2"
+source = "sparse+https://crates.my-company.example.com/"
+
+[[package]]
+name = "my-local-helper"
+version = "0.1.0"
