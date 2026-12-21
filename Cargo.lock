@@ -6,6 +6,7 @@ version = 3
 name = "cargo-checks-test"
 version = "0.1.0"
 dependencies = [
+ "env-test-guard",
  "serde",
  "serde_json",
 ]
@@ -38,3 +39,8 @@ dependencies = [
  "ryu",
  "serde",
 ]
+
+[[package]]
+name = "env-test-guard"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
